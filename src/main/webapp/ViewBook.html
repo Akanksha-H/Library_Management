@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>View Book Details</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; padding-top: 50px; background: #e8f5e9; }
+        table { width: 50%; margin: auto; border-collapse: collapse; background: white; box-shadow: 0 0 10px gray; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: center; }
+        th { background-color: #4CAF50; color: white; }
+    </style>
+</head>
+<body>
+
+    <h2>Library Catalog Inventory</h2>
+    
+    <table>
+        <tr>
+            <th>Field</th>
+            <th>Book Details</th>
+        </tr>
+        <tr>
+            <td><b>Book ID</b></td>
+            <td>{{ID}}</td>
+        </tr>
+        <tr>
+            <td><b>Name</b></td>
+            <td>{{NAME}}</td>
+        </tr>
+        <tr>
+            <td><b>Price</b></td>
+            <td>{{PRICE}}</td>
+        </tr>
+        <tr>
+            <td><b>Author</b></td>
+            <td>{{AUTHOR}}</td>
+        </tr>
+    </table>
+
+    <br><br>
+    <a href="dashboard">Back to Dashboard</a>
+
+</body>
+</html>

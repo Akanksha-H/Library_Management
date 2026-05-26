@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Book</title>
+    <style>
+      
+        body {
+            background: #e8f5e9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        
+        .form-card {
+            width: 480px;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        h2 {
+            color: #1b5e20; 
+            margin-top: 0;
+            margin-bottom: 28px;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+       
+        .input-group {
+            margin-bottom: 22px;
+            position: relative;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            color: #444444;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+       
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1.5px solid #cccccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 15px;
+            color: #333333;
+            background-color: #fafafa;
+            transition: all 0.3s ease;
+        }
+
+        
+        input[type="text"]:focus {
+            border-color: #2e7d32;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.15);
+            outline: none;
+        }
+
+       
+        input[type="submit"] {
+            width: 100%;
+            background: #2e7d32;
+            color: #ffffff;
+            border: none;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 700;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(46, 125, 50, 0.2);
+            transition: all 0.2s ease;
+            margin-top: 12px;
+        }
+
+        
+        input[type="submit"]:hover {
+            background: #1b5e20;
+            box-shadow: 0 6px 12px rgba(27, 94, 32, 0.3);
+            transform: translateY(-1px);
+        }
+        
+        input[type="submit"]:active {
+            transform: translateY(1px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-card">
+        <h2>Add New Book Details</h2>
+        
+        
+        <form action="addbook" method="post">
+            
+            <div class="input-group">
+                <label for="bookId">Book Catalog ID</label>
+                <input type="text" id="bookId" name="bookId" required placeholder="e.g., 101" />
+            </div>
+            
+            <div class="input-group">
+                <label for="bookName">Book Title</label>
+                <input type="text" id="bookName" name="bookName" required placeholder="e.g., Head First Servlets" />
+            </div>
+            
+            <div class="input-group">
+                <label for="bookPrice">Retail Price ($)</label>
+                <input type="text" id="bookPrice" name="bookPrice" required placeholder="e.g., 49.99" />
+            </div>
+            
+            <div class="input-group">
+                <label for="bookAuthor">Author Name</label>
+                <input type="text" id="bookAuthor" name="bookAuthor" required placeholder="e.g., Kathy Sierra" />
+            </div>
+            
+            <input type="submit" value="Save Book to Inventory"/>
+        </form>
+    </div>
+
+</body>
+</html>

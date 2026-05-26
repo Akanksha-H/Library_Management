@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <style>
+        body { background: #e8f5e9; font-family: Arial, sans-serif; text-align: center; padding-top: 50px; }
+        .card { width: 400px; margin: auto; background: white; padding: 40px; border-radius: 10px; box-shadow: 0 0 10px gray; margin-bottom: 20px; }
+        h1 { color: green; }
+        .btn-form { display: inline-block; margin: 5px; }
+        input[type='submit'] { padding: 10px 20px; font-size: 16px; border-radius: 5px; border: 1px solid #ccc; background-color: #4CAF50; color: white; cursor: pointer; }
+        input[type='submit']:hover { background-color: #45a049; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>Login Successful</h1>
+        <h2 id="person">Welcome to Book Portal</h2>
+    </div>
+
+    <!-- Actions Container Routing to Servlets -->
+    <div>
+        <!-- Triggers AddBook view form -->
+        <form action="AddBook.html" method="GET" class="btn-form">
+            <input type="submit" value="Add Book"/>
+        </form>
+
+        <!-- Triggers ViewBook data bridge routing -->
+        <form action="viewbook" method="GET" class="btn-form">
+            <input type="submit" value="View Book"/>
+        </form>
+
+        <!-- Triggers DeleteBook operational cleanup -->
+        <form action="deletebook" method="POST" class="btn-form">
+            <input type="submit" value="Delete Book"/>
+        </form>
+    </div>
+
+    <script type="text/javascript">
+        // Captures the parameters sent from the Dashboard Servlet routing step
+        const params = new URLSearchParams(window.location.search);
+        const name = params.get("name");
+        if(name) {
+            document.getElementById("person").innerHTML = "Welcome to Book Portal: " + name;
+        }
+    </script>
+
+</body>
+</html>
